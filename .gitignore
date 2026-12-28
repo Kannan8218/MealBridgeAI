@@ -16,3 +16,7 @@ MealBridge_AI_Complete_Development_Guide*.pdf
 # Sensitive files
 *.pem
 *.key
+
+# Local development artifacts
+*.zip
+projecy_structure.txt
