@@ -1,53 +1,18 @@
-# Virtual environments
+# Virtual environment
 .venv/
 venv/
-env/
 
-# API credentials and secrets
+# Credentials
 .env
 .env.*
 !.env.example
-secrets/
-credentials.json
-service-account*.json
-twilio_2FA_recovery_code*
+
+# Recovery codes
+*recovery_code*.txt
+
+# Local development guides
+MealBridge_AI_Complete_Development_Guide*.pdf
+
+# Sensitive files
 *.pem
 *.key
-
-# Python cache
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Build files
-build/
-dist/
-*.egg-info/
-
-# Local databases
-*.db
-*.sqlite
-*.sqlite3
-
-# Logs and temporary files
-*.log
-logs/
-tmp/
-temp/
-
-# IDE configuration
-.vscode/
-.idea/
-
-# Test coverage
-.coverage
-htmlcov/
-
-# Operating system files
-Thumbs.db
-.DS_Store
-
-# Local development reference document
-MealBridge_AI_Complete_Development_Guide_v2.pdf

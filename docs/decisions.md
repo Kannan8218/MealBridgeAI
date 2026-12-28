@@ -1,86 +1,30 @@
-\# MealBridge AI - Architecture Decisions
+# MealBridge AI - Architectural Decisions
 
+## Project Foundation
 
+- Development platform: Windows
+- IDE: Visual Studio Code
+- Project path: H:\MealBridge AI
+- Python version: 3.13
+- Version control: Git and GitHub
 
-\## ADR-001: Independent Development
+## Technology Decisions
 
+- FastAPI for backend REST APIs.
+- React and TypeScript for the user interface.
+- Progressive Web App for mobile access.
+- Neon PostgreSQL for cloud database storage.
+- Twilio Conversation Relay for telephone voice interactions.
+- Google Gemini for AI conversation and tool calling.
+- SQLAlchemy and Alembic for database management.
 
+## Security Decisions
 
-\- Date: 2026-12-21
+- Never commit real credentials to Git.
+- Store local secrets in an ignored .env file.
+- Use isolated development and demonstration data.
+- Use a shared backend for both web and voice operations.
 
-\- Status: Accepted
+## Participation
 
-\- Decision: Develop MealBridge AI independently for
-
-&#x20; the Twilio Voice AI Hackathon.
-
-\- Participation: Individual.
-
-\- Constraint: No BlockWill or employer-owned code.
-
-
-
-\## ADR-002: Backend
-
-
-
-\- Status: Accepted
-
-\- Decision: Python 3.13 with FastAPI.
-
-
-
-\## ADR-003: Voice AI
-
-
-
-\- Status: Proposed
-
-\- Decision: Twilio for voice communication and
-
-&#x20; Google Gemini for conversational AI.
-
-
-
-\## ADR-004: Database
-
-
-
-\- Status: Proposed
-
-\- Decision: PostgreSQL with SQLAlchemy and Alembic.
-
-
-
-\## ADR-005: Security
-
-
-
-\- Status: Accepted
-
-\- Decision: Keep credentials, API keys, recovery codes
-
-&#x20; and authentication tokens outside Git.
-
-
-
-\## ADR-006: Dependency Management
-
-
-
-\- Status: Accepted
-
-\- Decision: Maintain pinned dependencies using
-
-&#x20; requirements.txt and validate using pip check.
-
-
-
-\## ADR-007: Testing
-
-
-
-\- Status: Accepted
-
-\- Decision: Use Pytest and Pytest Asyncio.
-
+Individual project for the Twilio Voice AI Hackathon.

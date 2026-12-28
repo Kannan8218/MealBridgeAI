@@ -1,92 +1,32 @@
-\# MealBridge AI
+# MealBridge AI
 
+MealBridge AI is an AI-powered food redistribution platform
+connecting food donors, receivers and volunteer delivery partners.
 
+## User Roles
 
-A voice-first intelligent food donation and volunteer
+- Sender: Restaurants, event organizers and food donors.
+- Receiver: Orphanages, old age homes and food banks.
+- Volunteer: Food pickup and delivery partners.
+- Coordinator: Platform operations and exception management.
 
-dispatch platform.
+## Technology Stack
 
+- Backend: Python 3.13, FastAPI
+- Frontend: React, TypeScript, Vite
+- Mobile: Progressive Web App (PWA)
+- Database: Neon PostgreSQL
+- Voice AI: Twilio Conversation Relay
+- AI Model: Google Gemini
+- ORM: SQLAlchemy
+- Database Migrations: Alembic
 
+## Hackathon
 
-\## Hackathon
+Twilio Voice AI Hackathon
+Track 1 - Voice AI Agent
+Individual participation.
 
+## Development Status
 
-
-\- Event: Twilio Voice AI Hackathon
-
-\- Participation: Individual
-
-\- Track: Voice AI Agent
-
-\- Project: MealBridge AI
-
-
-
-\## Objective
-
-
-
-Connect food donors, NGOs, food banks and volunteers
-
-using an intelligent conversational voice assistant.
-
-
-
-\## Planned Features
-
-
-
-\- Voice-based food donation registration
-
-\- Food safety screening
-
-\- Vegetarian and non-vegetarian matching
-
-\- NGO and food bank matching
-
-\- Intelligent volunteer assignment
-
-\- Real-time pickup and delivery tracking
-
-\- Festival donation planning
-
-\- Administrator dashboard
-
-
-
-\## Technology Stack
-
-
-
-\- Python 3.13
-
-\- FastAPI
-
-\- Twilio
-
-\- Google Gemini
-
-\- PostgreSQL
-
-\- SQLAlchemy
-
-\- Alembic
-
-\- Pytest
-
-
-
-\## Development Status
-
-
-
-Initial development environment and repository setup.
-
-
-
-\## Ownership
-
-
-
-Independent individual hackathon project.
-
+Step 03 - Local development and source control setup.
