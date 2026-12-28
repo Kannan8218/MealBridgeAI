@@ -20,3 +20,25 @@ MealBridge_AI_Complete_Development_Guide*.pdf
 # Local development artifacts
 *.zip
 projecy_structure.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Account recovery and private keys
+*recovery_code*
+*recovery_codes*
+*.pem
+*.key
+
+# Local development artifacts
+*.zip
+*.log
+projecy_structure.txt
